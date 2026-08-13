@@ -1,3 +1,3 @@
 #projek uh
 
-#ni gua upadetttre
+#ni gua epdet
